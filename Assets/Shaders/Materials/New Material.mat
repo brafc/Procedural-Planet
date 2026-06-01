@@ -113,7 +113,7 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _GuidelineBrightness: 0.5
+    - _GuidelineBrightness: 0
     - _Metallic: 0
     - _NoiseSize: 50
     - _OcclusionStrength: 1
@@ -122,7 +122,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _SeaLevel: 0.5
+    - _SeaLevel: 0.12
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
@@ -130,11 +130,11 @@ Material:
     - _SrcBlendAlpha: 1
     - _Surface: 0
     - _Temp: 0
-    - _Temperature: 64.1
+    - _Temperature: 36.8
     - _TerrainFrequency: 0.8
-    - _TerrainLacunarity: 4.59
-    - _TerrainNoiseScale: 1.93
-    - _TerrainPersistence: 0.196
+    - _TerrainLacunarity: 1.31
+    - _TerrainNoiseScale: 12.21
+    - _TerrainPersistence: 1
     - _ViewPlateBoundaries: 0
     - _ViewTectonics: 0
     - _WorkflowMode: 1
